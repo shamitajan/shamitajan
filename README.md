@@ -49,43 +49,111 @@ Each entry is backed by a project on this account, named beneath it.
 
 ## Featured projects
 
-<a href="https://github.com/shamitajan/cybermine"><img src="assets/card-cybermine.png" width="100%" alt="CYBERMINE: pixel-art security adventure. An investigator beside a cart of glowing crystals in a lantern-lit mine."></a>
+<table>
+<tr><th align="left" width="900">
+
+### CYBERMINE
+
+</th></tr>
+<tr><td>
 
 **A cybersecurity adventure game in six cases.** Players investigate a breach across a pixel-art island, working through phishing, ciphers, web attacks, network traffic, digital forensics and prompt injection. Every attack is a self-contained simulation.
 
-`TypeScript` `Phaser` `React` `Vite`
+```yaml
+type: Cybersecurity game
+status: Playable
+stack:
+  - TypeScript, Phaser
+  - React, Vite
+```
+
+</td></tr>
+<tr><td>
 
 **[Play in the browser](https://cybermine-theta.vercel.app)** · [Repository](https://github.com/shamitajan/cybermine)
 
-<br>
+</td></tr>
+</table>
 
-<a href="https://github.com/shamitajan/stegomine"><img src="assets/card-stegomine.png" width="100%" alt="STEGOMINE: steganography and forensics. A night landscape dissolves into its bit plane, where a magnifier reveals a hidden key."></a>
+<table>
+<tr><th align="left" width="900">
+
+### STEGOMINE
+
+</th></tr>
+<tr><td>
 
 **A local workstation for hiding, finding and examining data in PNG images.** It embeds and extracts payloads with optional AES-256-GCM encryption, runs statistical steganalysis, writes forensic reports, and compares embedding settings side by side. Findings are graded by strength of evidence, with measured false-alarm rates.
 
-`Python` `FastAPI` `OpenCV` `SciPy` `React` `TypeScript`
+```yaml
+type: Forensics workstation
+status: Working application
+stack:
+  - Python, FastAPI
+  - OpenCV, SciPy
+  - React, TypeScript
+```
+
+</td></tr>
+<tr><td>
 
 [Repository](https://github.com/shamitajan/stegomine)
 
-<br>
+</td></tr>
+</table>
 
-<a href="https://github.com/shamitajan/cosmomine"><img src="assets/card-cosmomine.png" width="100%" alt="COSMOMINE: cryptography research prototype. Stars joined into the shape of a padlock above an observatory."></a>
+<table>
+<tr><th align="left" width="900">
+
+### COSMOMINE
+
+</th></tr>
+<tr><td>
 
 **A research prototype that ties an encrypted message to a reproducible map of real stars.** Protection comes from a standard cipher and a secret key, not from the sky: its own experiments credit public star data with no added entropy. It has not been independently reviewed and is not meant for sensitive data.
 
-`Python` `NumPy` `SciPy` `Flask` `Gaia and TESS data`
+```yaml
+type: Cryptography research
+status: Research prototype
+stack:
+  - Python, NumPy
+  - SciPy, Flask
+  - Gaia and TESS data
+```
+
+</td></tr>
+<tr><td>
 
 [Repository](https://github.com/shamitajan/cosmomine)
 
-<br>
+</td></tr>
+</table>
 
-<a href="https://github.com/shamitajan/quishmine"><img src="assets/card-quishmine.png" width="100%" alt="QUISHMINE: QR-code phishing detection, in design. A scanner reads a QR code while a fishing hook lifts pieces out of it."></a>
+<table>
+<tr><th align="left" width="900">
+
+### QUISHMINE
+
+</th></tr>
+<tr><td>
 
 **A planned platform for detecting and investigating QR-code phishing.** The design combines image processing, explainable machine learning on URLs, and tracing a link to its final destination. The architecture, threat model and research plan are written. Implementation has not started.
 
-`Design stage` `Planned: Python, OpenCV, scikit-learn`
+```yaml
+type: QR-phishing detection
+status: Design stage
+planned:
+  - Python, OpenCV
+  - scikit-learn
+```
+
+</td></tr>
+<tr><td>
 
 [Repository](https://github.com/shamitajan/quishmine)
+
+</td></tr>
+</table>
 
 ## Contact
 
