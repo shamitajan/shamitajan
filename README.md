@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Pixel-art night scene. An investigator in a hard hat walks toward a round vault door with a glowing keyhole, set in a crystal-studded crag. A terminal, a black cat and an island skyline sit to the left, under the words: Shamita Jagarlamudi, AI Security Researcher, Offensive Security.">
+  <img src="assets/profile-banner.png" width="640" alt="Pixel-art night scene. An investigator in a hard hat walks toward a round vault door with a glowing keyhole, set in a crystal-studded crag. A terminal, a black cat and an island skyline sit to the left, under the words: Shamita Jagarlamudi, AI Security Researcher, Offensive Security.">
 </p>
 
 <h1 align="center">Shamita Jagarlamudi</h1>
@@ -59,14 +59,6 @@ Each entry is backed by a project on this account, named beneath it.
 
 **A cybersecurity adventure game in six cases.** Players investigate a breach across a pixel-art island, working through phishing, ciphers, web attacks, network traffic, digital forensics and prompt injection. Every attack is a self-contained simulation.
 
-```yaml
-type: Cybersecurity game
-status: Playable
-stack:
-  - TypeScript, Phaser
-  - React, Vite
-```
-
 </td></tr>
 <tr><td>
 
@@ -84,15 +76,6 @@ stack:
 <tr><td>
 
 **A local workstation for hiding, finding and examining data in PNG images.** It embeds and extracts payloads with optional AES-256-GCM encryption, runs statistical steganalysis, writes forensic reports, and compares embedding settings side by side. Findings are graded by strength of evidence, with measured false-alarm rates.
-
-```yaml
-type: Forensics workstation
-status: Working application
-stack:
-  - Python, FastAPI
-  - OpenCV, SciPy
-  - React, TypeScript
-```
 
 </td></tr>
 <tr><td>
@@ -112,15 +95,6 @@ stack:
 
 **A research prototype that ties an encrypted message to a reproducible map of real stars.** Protection comes from a standard cipher and a secret key, not from the sky: its own experiments credit public star data with no added entropy. It has not been independently reviewed and is not meant for sensitive data.
 
-```yaml
-type: Cryptography research
-status: Research prototype
-stack:
-  - Python, NumPy
-  - SciPy, Flask
-  - Gaia and TESS data
-```
-
 </td></tr>
 <tr><td>
 
@@ -138,14 +112,6 @@ stack:
 <tr><td>
 
 **A planned platform for detecting and investigating QR-code phishing.** The design combines image processing, explainable machine learning on URLs, and tracing a link to its final destination. The architecture, threat model and research plan are written. Implementation has not started.
-
-```yaml
-type: QR-phishing detection
-status: Design stage
-planned:
-  - Python, OpenCV
-  - scikit-learn
-```
 
 </td></tr>
 <tr><td>
