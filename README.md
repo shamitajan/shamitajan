@@ -8,9 +8,9 @@
 
 ## About
 
-I study how systems get broken, with a growing focus on the ones built around language models. My way in is to build: a game that teaches real attack techniques, a forensics workstation for data hidden in images, and a cryptography prototype that reports what its idea does not achieve.
+I am Shamita Jagarlamudi, and my passion lies in discovering stuff beyond the known. I enjoy understanding how systems break and how they can be made more secure. My work focuses on practical cybersecurity, from web application security and vulnerability assessment to building machine learning solutions that solve real security problems.
 
-I care about showing the evidence, stating the limits, and keeping offensive work inside safe, authorised environments.
+Outside work, I enjoy experimenting with security tools, writing and speaking about technology, and continuously learning through research and hands-on projects.
 
 ## Research interests
 
