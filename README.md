@@ -61,18 +61,6 @@ Each entry is backed by a project on this account, named beneath it.
 
 [View Repository](https://github.com/shamitajan/stegomine)
 
-### COSMOMINE
-
-**A research prototype that ties an encrypted message to a reproducible map of real stars.** Protection comes from a standard cipher and a secret key, not from the sky: its own experiments credit public star data with no added entropy. It has not been independently reviewed and is not meant for sensitive data.
-
-[View Repository](https://github.com/shamitajan/cosmomine)
-
-### QUISHMINE
-
-**A planned platform for detecting and investigating QR-code phishing.** The design combines image processing, explainable machine learning on URLs, and tracing a link to its final destination. The architecture, threat model and research plan are written. Implementation has not started.
-
-[View Repository](https://github.com/shamitajan/quishmine)
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/shamita-jagarlamudi/) · [GitHub](https://github.com/shamitajan)
